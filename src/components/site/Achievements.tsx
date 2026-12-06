@@ -27,7 +27,11 @@ export function Achievements() {
         {achievements.length > 0 ? (
           <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {achievements.map((item, i) => (
-              <Reveal as="li" key={item.title} delay={i * 70}>
+              <Reveal
+                as="li"
+                key={item.url ?? item.imageUrl ?? `${item.title}-${item.category}-${i}`}
+                delay={i * 70}
+              >
                 <article className="panel card-hover h-full p-6">
                   {item.imageUrl ? (
                     <div className="mb-4 overflow-hidden rounded-xl border border-border bg-muted/20">

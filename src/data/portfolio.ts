@@ -403,12 +403,7 @@ export const experienceFallback =
 export type Achievement = {
   title: string;
   category:
-    | "Certification"
-    | "Hackathon"
-    | "Competition"
-    | "Project"
-    | "Course"
-    | "Technical Milestone";
+    "Certification" | "Hackathon" | "Competition" | "Project" | "Course" | "Technical Milestone";
   date?: string;
   description?: string;
   url?: string;
